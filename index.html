@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media Portal · Boas festas 2026 · Opções</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Media Portal · Boas festas 2026">
+<meta property="og:image" content="web/og.jpg">
+<style>
+@font-face{font-family:Sora;font-weight:700;src:url(fonts/Sora-Bold.ttf)}
+@font-face{font-family:Manrope;font-weight:500;src:url(fonts/Manrope-Medium.ttf)}
+@font-face{font-family:Manrope;font-weight:700;src:url(fonts/Manrope-Bold.ttf)}
+:root{--preto:#05070D;--navy:#14273F;--sup:#0C121F;--or:#D9541E;--orl:#FF7A3D;--azul:#6BA4EC;--txt:#E1E7EF;--mut:#93A3B8;--borda:#1D3350}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--preto);color:var(--txt);font:500 17px/1.6 Manrope,system-ui,sans-serif}
+a{color:var(--orl)}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+header{background:radial-gradient(120% 90% at 80% 0%,#3a1c0e 0%,#14273F 38%,#05070D 80%);border-bottom:1px solid var(--borda)}
+header .w{padding-top:64px;padding-bottom:56px}
+.tag{display:inline-block;font:700 13px Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--orl)}
+h1,h2,h3{font-family:Sora,system-ui;font-weight:700;color:#fff;margin:0}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:14px 0 18px}
+h1 b,h2 b{color:var(--orl)}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin:0 0 10px}
+h3{font-size:21px;margin:0 0 6px}
+.lead{font-size:19px;max-width:760px;color:var(--txt);margin:0}
+.datas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.datas div{background:rgba(5,7,13,.55);border:1px solid var(--borda);border-radius:12px;padding:10px 16px;font-size:15px}
+.datas div strong{display:block;color:#fff;font:700 16px Manrope}
+.datas .hoje{border-color:var(--or);box-shadow:inset 0 0 0 1px var(--or)}
+nav{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+nav .w{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--txt);font:700 14px Manrope;padding:7px 14px;border-radius:99px;border:1px solid var(--borda)}
+nav a:hover{border-color:var(--or);color:#fff}
+section{padding:64px 0;border-bottom:1px solid var(--borda)}
+.sub{color:var(--mut);max-width:760px;margin:0 0 28px}
+.pecas{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;align-items:start}
+figure{margin:0;background:var(--sup);border:1px solid var(--borda);border-radius:14px;padding:12px}
+figure button{all:unset;display:block;cursor:zoom-in;border-radius:8px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-top:10px;font-size:14px;color:var(--mut)}
+figcaption strong{color:#fff;font:700 15px Manrope}
+figcaption a{font-size:13px;white-space:nowrap}
+.ideia{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-bottom:28px;align-items:end}
+.ideia ul{margin:0;padding-left:18px;color:var(--txt)}
+.ideia li{margin:3px 0}
+.chip{display:inline-block;font:700 12px Manrope;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:rgba(217,84,30,.16);color:var(--orl);margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--borda);vertical-align:top}
+th{font:700 13px Manrope;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+td:first-child{color:#fff;font-weight:700;width:30%}
+.ok{color:#7FD49A;font-weight:700}
+.at{color:#F2B15C;font-weight:700}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.dec div{background:var(--sup);border:1px solid var(--borda);border-left:4px solid var(--or);border-radius:12px;padding:18px 20px}
+.dec p{margin:6px 0 0;color:var(--txt);font-size:15.5px}
+.pal{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.pal span{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut)}
+.pal i{width:22px;height:22px;border-radius:6px;border:1px solid #ffffff30;display:inline-block}
+footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
+dialog{padding:0;border:0;background:transparent;max-width:96vw;max-height:96vh}
+dialog img{display:block;max-width:96vw;max-height:92vh;width:auto;height:auto;border-radius:8px}
+dialog p{margin:8px 0 0;text-align:center;color:#fff;font-size:14px}
+dialog::backdrop{background:rgba(2,3,6,.9)}
+@media (max-width:860px){.pecas{grid-template-columns:1fr 1fr}.ideia{grid-template-columns:1fr}td:first-child{width:auto}}
+@media (max-width:560px){.pecas{grid-template-columns:1fr}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <span class="tag">Media Portal · Boas festas 2026 · Primeira versão</span>
+  <h1>Três caminhos para o <b>obrigado</b> de fim de ano</h1>
+  <p class="lead">Cada opção traz as três peças do briefing, com os textos exatos de cada página: o post do LinkedIn, o e-mail e o card do time. Toque em uma peça para ver em tamanho real.</p>
+  <div class="datas">
+    <div class="hoje"><strong>Ter, 15/12</strong>Primeira versão (esta página)</div>
+    <div><strong>Qua, 16/12</strong>Escolha e ajustes</div>
+    <div><strong>Qui, 17/12</strong>Arquivos finais</div>
+    <div><strong>Sex, 18/12</strong>Publicação</div>
+  </div>
+</div></header>
+
+<nav><div class="w">
+  <a href="#op1">1 · Bola de vidro</a><a href="#op2">2 · Presente</a><a href="#op3">3 · Caneca</a><a href="#briefing">Checagem do briefing</a><a href="#decidir">Pontos para decidir</a><a href="#arquivos">Arquivos</a>
+</div></nav>
+
+<main>
+<section id="op1"><div class="w">
+  <div class="ideia">
+    <div><span class="chip">Opção 1</span><h2>Bola de <b>vidro</b></h2>
+      <p class="sub" style="margin:0">Segue a direção festiva aprovada na rodada anterior. Uma bola de vidro pendurada leva o símbolo da Media Portal aceso por dentro, entre as luzes desfocadas. O texto fica alinhado à esquerda, como numa carta.</p></div>
+    <ul><li>Símbolo oficial dentro da bola, sem girar nem inclinar</li><li>"Boas festas" em laranja, com brilho</li><li>No e-mail, a faixa do recesso fica no rodapé</li></ul>
+  </div>
+  <div class="pecas" data-op="1-Bola"></div>
+</div></section>
+
+<section id="op2"><div class="w">
+  <div class="ideia">
+    <div><span class="chip">Opção 2</span><h2>O <b>presente</b></h2>
+      <p class="sub" style="margin:0">Composição centralizada, como pede o briefing. As luzes quentes ficam no alto e um presente azul-marinho com fita laranja fecha a cena no canto. No e-mail, o recesso vai num cartão de vidro.</p></div>
+    <ul><li>Tudo centralizado, como um cartão</li><li>Fita do presente na cor da marca</li><li>Cartão do recesso com a data de volta em destaque</li></ul>
+  </div>
+  <div class="pecas" data-op="2-Presente"></div>
+</div></section>
+
+<section id="op3"><div class="w">
+  <div class="ideia">
+    <div><span class="chip">Opção 3</span><h2>A <b>caneca</b> na mesa</h2>
+      <p class="sub" style="margin:0">Fim de expediente: a mesa de trabalho à noite, uma caneca e as luzes da festa lá fora. É o tom mais próximo e humano das três, e conversa bem com o card do time.</p></div>
+    <ul><li>Tudo centralizado</li><li>"Boas festas" num botão laranja</li><li>O fecho do card do time fica ao lado da caneca</li></ul>
+  </div>
+  <div class="pecas" data-op="3-Caneca"></div>
+</div></section>
+
+<section id="briefing"><div class="w">
+  <h2>Checagem do <b>briefing</b></h2>
+  <p class="sub">O que o briefing pede e como as três opções atendem.</p>
+  <table>
+    <tr><th>Pede</th><th>Como está</th></tr>
+    <tr><td>Post do LinkedIn</td><td><span class="ok">✓</span> 1080 × 1350 px, PNG</td></tr>
+    <tr><td>E-mail em uma imagem</td><td><span class="ok">✓</span> 1200 × 1900 px, JPG, entre 361 e 382 KB (o limite é cerca de 400 KB)</td></tr>
+    <tr><td>Card do time</td><td><span class="ok">✓</span> 1080 × 1350 px, PNG, com as datas em quadro e o "Voltamos" em destaque laranja</td></tr>
+    <tr><td>Corpo com pelo menos 32 px</td><td><span class="ok">✓</span> Corpo de 33 a 38 px nas peças</td></tr>
+    <tr><td>Textos do briefing</td><td><span class="ok">✓</span> Os textos de cada página, na ordem, sem alterar palavras</td></tr>
+    <tr><td>Paleta da marca</td><td><span class="ok">✓</span> Azul-marinho profundo no fundo e luzes só em tons de laranja
+      <div class="pal"><span><i style="background:#05070D"></i>#05070D</span><span><i style="background:#14273F"></i>#14273F</span><span><i style="background:#D9541E"></i>#D9541E</span><span><i style="background:#6BA4EC"></i>#6BA4EC</span></div></td></tr>
+    <tr><td>Logo oficial, sem mudar a cor</td><td><span class="ok">✓</span> Logo branco da Media Portal na versão horizontal, com o símbolo ao lado do nome</td></tr>
+    <tr><td>Arquivo aberto</td><td><span class="ok">✓</span> Um PSD por peça, com camadas separadas e textos editáveis</td></tr>
+    <tr><td>Fugir de Papai Noel, rena, vermelho com verde, glitter</td><td><span class="ok">✓</span> Nenhum desses elementos aparece</td></tr>
+    <tr><td>Composição centralizada</td><td><span class="at">!</span> As opções 2 e 3 são centralizadas. A opção 1 segue a direção aprovada antes, com texto à esquerda.</td></tr>
+  </table>
+</div></section>
+
+<section id="decidir"><div class="w">
+  <h2>Pontos para <b>decidir</b></h2>
+  <p class="sub">Pontos em que as opções se afastam do briefing ao pé da letra. Qualquer um deles pode ser ajustado ainda nesta rodada.</p>
+  <div class="dec">
+    <div><h3>Qual opção segue?</h3><p>Dá para escolher uma das três ou combinar partes, por exemplo a cena da opção 2 com o botão "Boas festas" da opção 3.</p></div>
+    <div><h3>Logo no topo ou no rodapé</h3><p>O briefing coloca o logo no rodapé. Nas três opções ele está no alto, como na direção aprovada. Mudar para o rodapé é rápido.</p></div>
+    <div><h3>Fontes</h3><p>Usamos as fontes do Design System da marca: Sora nos títulos e Manrope no texto. O fecho "Boas festas" usa Montserrat Bold Italic, porque essas duas não têm itálico. Se o site usar outras fontes, trocamos.</p></div>
+    <div><h3>Imagens de fundo</h3><p>As cenas foram geradas com IA e tratadas para parecer fotos de verdade, como o briefing pede. Vale você olhar com atenção para conferir se nenhuma tem "cara de IA".</p></div>
+    <div><h3>Galho de pinheiro (opção 1)</h3><p>O briefing pede para evitar árvore de Natal. A opção 1 mostra só um galho desfocado com a bola de vidro. Se preferir, tiramos o galho.</p></div>
+  </div>
+</div></section>
+
+<section id="arquivos"><div class="w">
+  <h2>Arquivos</h2>
+  <p class="sub">Os links de cada peça baixam a arte em tamanho real. Os PSDs editáveis e as fontes estão na pasta do projeto no Drive.</p>
+  <table id="tab-arq"><tr><th>Peça</th><th>Opção 1 · Bola</th><th>Opção 2 · Presente</th><th>Opção 3 · Caneca</th></tr></table>
+</div></section>
+</main>
+
+<footer><div class="w">Media Portal · Boas festas 2026 · primeira versão · 15/12/2026</div></footer>
+
+<dialog id="zoom"><img id="zimg" alt=""><p id="zcap"></p></dialog>
+
+<script>
+const PECAS=[['LinkedIn','Post do LinkedIn','1080 × 1350 · PNG','png'],['Email','E-mail','1200 × 1900 · JPG','jpg'],['Card-Time','Card do time','1080 × 1350 · PNG','png']];
+const NOMES={'1-Bola':'Opção 1 · Bola','2-Presente':'Opção 2 · Presente','3-Caneca':'Opção 3 · Caneca'};
+const dlg=document.getElementById('zoom'),zimg=document.getElementById('zimg'),zcap=document.getElementById('zcap');
+document.querySelectorAll('.pecas').forEach(box=>{
+  const op=box.dataset.op;
+  PECAS.forEach(([k,nome,spec,ext])=>{
+    const base=`MP-Fim-de-Ano-2026-${op}-${k}`;
+    const f=document.createElement('figure');
+    f.innerHTML=`<button type="button" aria-label="Ampliar ${nome}"><img loading="lazy" src="web/${base}.jpg" alt="${NOMES[op]}: ${nome}"></button><figcaption><span><strong>${nome}</strong><br>${spec}</span><a href="pecas/${base}.${ext}" download>baixar</a></figcaption>`;
+    f.querySelector('button').onclick=()=>{zimg.src=`pecas/${base}.${ext}`;zcap.textContent=`${NOMES[op]} · ${nome} · ${spec}`;dlg.showModal()};
+    box.appendChild(f);
+  });
+});
+dlg.onclick=()=>dlg.close();
+const tab=document.getElementById('tab-arq');
+PECAS.forEach(([k,nome,spec,ext])=>{
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td>${nome}<br><span style="font-weight:500;color:var(--mut);font-size:13px">${spec}</span></td>`+Object.keys(NOMES).map(op=>`<td><a href="pecas/MP-Fim-de-Ano-2026-${op}-${k}.${ext}" download>baixar</a></td>`).join('');
+  tab.appendChild(tr);
+});
+</script>
+</body>
+</html>
